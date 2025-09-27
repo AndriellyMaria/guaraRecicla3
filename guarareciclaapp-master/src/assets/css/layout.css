@@ -1,0 +1,6 @@
+header, footer { background: var(--c-primary); color:#fff; padding:1rem; }
+.container      { width:min(90%,1200px); margin:auto; }
+.grid           { display:grid; gap:1rem; }
+@media (min-width:768px){
+  .grid-2cols  { grid-template-columns:1fr 1fr; }
+}

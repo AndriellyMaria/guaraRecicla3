@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora&display=swap');
+
+.pagina-social {
+  font-family: 'Sora', sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 2rem;
+  position: relative;
+  background-color: transparent;
+  text-align: center;
+  color: #333;
+}
+
+/* Título */
+.titulo-social {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: #62a05f;
+}
+
+.btn-voltar,
+.perfil-bolinha {
+  position: fixed;
+  top: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #62a05f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: background-color 0.3s;
+  
+  /* Resetar box model */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  /* Centralizar conteúdo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Forçar sem altura extra de linha */
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+/* Posicionamento horizontal */
+.btn-voltar {
+  left: 20px;
+}
+
+.perfil-bolinha {
+ right: 20px;
+}
+
+/* Hover igual */
+.btn-voltar:hover,
+.perfil-bolinha:hover {
+  background-color: #4e814b;
+}
+
+
+/* Lista de posts */
+.lista-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* Card do post */
+.card-post {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  gap: 1rem;
+  text-align: left;
+}
+
+/* Imagem do post */
+.post-img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* Info */
+.info {
+  flex: 1;
+}
+
+.info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.info p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.btn-curtir {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: #ffe0e0;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  color: #e74c3c;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.btn-curtir:hover {
+  background-color: #ffcccc;
+}
+
+/* Botão flutuante para adicionar post */
+.btn-adicionar {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 56px;
+  height: 56px;
+  background-color: #62a05f;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+  z-index: 100;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.btn-adicionar:hover {
+  background-color: #7dd5e6;
+}

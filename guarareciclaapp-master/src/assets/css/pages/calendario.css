@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora&display=swap');
+
+:root {
+  --c-primary: #fff5e3;
+  --c-secondary: #333;
+  --c-text: #333;
+  --fs-base: 16px;
+  --radius: 8px;
+  --c-hover: #7dd5e6;
+  --c-btn: #62a05f;
+  --c-btn-dark: #4e814b;
+}
+
+body {
+  font-family: 'Sora', sans-serif;
+  color: var(--c-text);
+  background-color: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+.pagina-calendario {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.pagina-calendario select {
+  max-width: 400px;
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+  margin-bottom: 2rem;
+}
+
+.pagina-calendario table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.pagina-calendario th,
+.pagina-calendario td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  color: var(--c-secondary);
+  text-align: center;
+}
+
+button.btn-voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--c-btn);
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: background-color 0.3s;
+}
+
+button.btn-voltar:hover {
+  background-color: var(--c-btn-dark);
+}
+
+.img-coleta {
+  max-width: 300px;
+  margin: 10px auto 30px auto;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.img-coleta:hover {
+  transform: scale(1.05);
+}
+
+.horarios-coleta h2 {
+  margin-top: 0;
+}
+
+button.btn-notificar {
+  background-color: var(--c-btn);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 12px 20px;
+  margin-top: 16px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  font-family: 'Sora', sans-serif;
+  width: auto;
+  min-width: 220px;
+}
+
+button.btn-notificar:hover {
+  background-color: var(--c-hover);
+  border-color: #3a3a3a;
+}

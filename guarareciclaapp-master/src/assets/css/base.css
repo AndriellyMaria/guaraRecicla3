@@ -1,0 +1,88 @@
+/* Fonte Sora */
+@import url('https://fonts.googleapis.com/css2?family=Sora&display=swap');
+
+/* Reset simples */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Variáveis globais */
+:root {
+  --c-primary: #fff5e3; /* amarelo claro */
+  --c-secondary: #333;
+  --c-text: #333;
+  --fs-base: 16px;
+  --radius: 8px;
+}
+
+body {
+  font: 400 var(--fs-base)/1.6 'Sora', sans-serif;
+  color: var(--c-text);
+  background-color: var(--c-primary); /* aqui o fundo amarelo */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75em;
+}
+
+.titulo-principal {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: #62a05f;
+  text-align: center; /* garante que o título fique centralizado */
+  font-weight: 700; /* deixa o texto mais forte e destacado */
+  font-family: 'Sora', sans-serif;
+}
+
+.btn-voltar,
+.perfil-bolinha {
+  box-sizing: border-box;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75em;
+}
+
+input,
+textarea,
+select {
+  font-family: 'Sora', sans-serif;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  padding: 10px;
+}
+
+.btn-voltar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+  background-color: #62a05f; /* verde que você usou */
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.btn-voltar:hover {
+  background-color: #4a7b4a;
+}

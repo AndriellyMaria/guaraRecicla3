@@ -1,0 +1,75 @@
+.home-container {
+  font-family: 'Sora', sans-serif;
+  max-width: 400px;  /* largura fixa para controlar alinhamento */
+  margin: 40px auto; /* centralizar horizontalmente */
+  padding: 2rem;
+  background-color: #62a05f;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza conteúdo horizontalmente */
+}
+
+.home-wrapper {
+  position: relative;
+  min-height: 100vh;
+}
+
+.background-green {
+  position: fixed; /* fixa na tela inteira */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #62a05f; /* verde que você quer */
+  z-index: -1; /* fica atrás de todo conteúdo */
+}
+
+.titulo-home {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Botão base */
+.home-button {
+  font-family: 'Sora', sans-serif;
+  background-color: #fff5e3;
+  color: #3a3a3a;
+  border: 2px solid #3a3a3a;
+  border-radius: 12px;  /* borda arredondada, mas retangular */
+  font-weight: 600;
+  cursor: pointer;
+  padding: 12px 0;
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 4px 6px 0 rgba(64, 64, 64, 0.5);
+  display: block;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.home-button:hover {
+  background-color: #7dd5e6;
+  border-color: #3a3a3a;
+  box-shadow: 0 4px 12px rgba(58, 58, 58, 0.5);
+}
+
+/* Container dos dois botões do meio */
+.row {
+  display: flex;
+  justify-content: space-between; /* espaço entre os dois */
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Cada botão meio ocupa metade do espaço menos a margem */
+.home-button.half {
+  width: calc(50% - 10px); /* divide a linha e considera o gap */
+  margin-bottom: 0; /* tirar margin bottom para alinhar com o layout */
+  padding: 12px 0;
+}

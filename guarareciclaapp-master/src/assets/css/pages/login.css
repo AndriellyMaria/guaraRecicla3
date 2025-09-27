@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora&display=swap');
+
+/* Reset geral (se desejar deixar aqui, mas ideal ir para global.css) */
+.login-container *,
+.login-container *::before,
+.login-container *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Variáveis locais (se quiser pode deixar no global também) */
+:root {
+  --cor-borda: #505050;
+  --cor-sombra: rgba(80, 80, 80, 0.3);
+  --cor-texto: #505050;
+  --fonte-principal: 'Sora', sans-serif;
+}
+
+/* Corpo da página - apenas se o Login usa sozinho */
+body {
+  background-color: #fff5e3;
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto);
+}
+
+/* Container do login */
+.login-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+/* Título */
+.login-container h1 {
+  text-align: center;
+  color: var(--cor-texto);
+  margin-bottom: 25px;
+}
+
+/* Formulário */
+.login-container form div {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.login-container label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Inputs */
+.login-container input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid var(--cor-borda);
+  border-radius: 999px;
+  font-size: 14px;
+  outline: none;
+  box-shadow: 3px 4px 0 var(--cor-sombra);
+  transition: border-color 0.3s ease;
+  font-family: var(--fonte-principal);
+}
+
+.login-container input:focus {
+  border-color: #218838;
+  box-shadow: 4px 6px 0 rgba(33, 136, 56, 0.5);
+}
+
+/* Mensagem de erro */
+.login-container .erro-mensagem {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 10px 15px;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Botões */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #62a05f;
+  border: none;
+  border-radius: 999px;
+  color: var(--cor-texto);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 3px 4px 0 var(--cor-sombra);
+  font-family: var(--fonte-principal);
+  transition: background-color 0.2s ease;
+}
+
+.login-container button:hover {
+  background-color: #7dd5e6 !important;
+  border-color: #3a3a3a !important;
+  box-shadow: 4px 6px 0 rgba(64, 64, 64, 0.5);
+}
+
+/* Botões secundários */
+.login-container button.btn-secundario {
+  background-color: #98e2ef !important;
+  border: 2px solid var(--cor-borda) !important;
+  color: var(--cor-texto) !important;
+}
+
+.login-container .botoes-lado-a-lado {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.login-container .botoes-lado-a-lado button {
+  flex: 1;
+  margin-top: 0;
+  width: auto !important;
+}
